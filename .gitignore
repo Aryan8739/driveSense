@@ -1,6 +1,10 @@
  # Created by https://www.toptal.com/developers/gitignore/api/node,react
 # Edit at https://www.toptal.com/developers/gitignore?templates=node,react
-
+node_modules/
+client/node_modules/
+.env
+dist/
+client/dist/
 ### Node ###
 # Logs
 logs
