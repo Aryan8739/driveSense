@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",
+    "checkJs": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "exclude": ["node_modules", "client/node_modules", "dist", "client/dist"]
+}
